@@ -67,7 +67,7 @@ const Education = () => {
           className="mb-16"
         >
           <p className="font-['JetBrains_Mono',monospace] text-[10px] uppercase tracking-[0.3em] text-[#A88B5B] font-bold mb-3">
-            04 / Education
+            03 / Education
           </p>
           <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-[#2F3F3B]">
             Academic{" "}

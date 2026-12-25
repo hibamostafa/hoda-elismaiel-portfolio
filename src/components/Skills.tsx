@@ -88,7 +88,7 @@ const Skills = () => {
             <div className="inline-flex items-center gap-3">
               <span className="h-[1px] w-6 bg-[#A88B5B]" />
               <span className="font-['JetBrains_Mono',monospace] text-[10px] uppercase tracking-[0.3em] font-bold text-[#A88B5B]">
-                03 / Skills &amp; Competencies
+                02 / Skills &amp; Competencies
               </span>
             </div>
 
