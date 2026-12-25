@@ -1,0 +1,16 @@
+
+
+```
+├── src/                    # Website source code
+│   ├── components/        # React components
+│   ├── lib/
+│   │   └── firebase/     # Firebase configuration & utilities
+│   └── pages/            # Page components
+├── web-app/            # Flutter Web application
+│   ├── lib/
+│   │   ├── screens/     # App screens
+│   │   ├── services/    # Firebase services
+│   │   └── models/      # Data models
+│   └── pubspec.yaml     # Flutter dependencies
+└── package.json          # Website dependencies
+```
